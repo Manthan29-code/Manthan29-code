@@ -1,14 +1,13 @@
 <div align="center">
+ 
+<img src="Manthan_Movaliya_LinkedIn_Banner.gif" width="100%"/> 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d17,50:4c1d95,100:A855F7&height=190&section=header&text=Manthan29-code&fontSize=52&fontColor=e9d5ff&animation=fadeIn&fontAlignY=45&descAlignY=100" width="100%"/> 
 
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" >
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=700&color=C084FC&center=true&vCenter=true&width=680&height=40&lines=Software+Engineer_;AI+Engineer_;Full+Stack+Developer_;Backend+Developer_;Building+AI-powered+Products_;Turning+Ideas+Into+Production+Systems_;Open+to+SDE+Opportunities_" alt="Typing SVG" />
 </a>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" >
-
 <br/><br/>
 <div style="display: flex; flex-direction: row; align-items: center; gap: 5px; justify-content: center; overflow-wrap: break-word;">
   <a href="https://www.linkedin.com/in/manthan-movaliya-0601a3287"><img src="https://img.shields.io/badge/LinkedIn-A855F7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e" /></a>
